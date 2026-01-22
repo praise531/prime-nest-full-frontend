@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prime Nest - Wallet and Payments">
+  <title>Wallet - Prime Nest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar-overlay"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="../index.html" class="sidebar-logo">
+          <img src="../images/logo.png" alt="Prime Nest" class="sidebar-logo-img">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="../dashboard.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+          </svg>
+          Dashboard
+        </a>
+        <a href="transactions.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+          Transactions
+        </a>
+        <a href="messages.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          Messages
+          <span class="sidebar-badge">3</span>
+        </a>
+        <a href="wallet.html" class="sidebar-link active">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 8v8"/><path d="M8 12h8"/>
+          </svg>
+          Wallet
+        </a>
+        <a href="notifications.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+          </svg>
+          Notifications
+          <span class="sidebar-badge">5</span>
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+          Profile
+        </a>
+        <a href="settings.html" class="sidebar-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-user">
+        <div class="sidebar-user-info">
+          <div class="sidebar-avatar">JD</div>
+          <div>
+            <div class="sidebar-user-name">John Doe</div>
+            <div class="sidebar-user-email">john@example.com</div>
+          </div>
+        </div>
+        <a href="../index.html" class="sidebar-signout">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          Sign Out
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="dashboard-main">
+      <header class="dashboard-header">
+        <div class="dashboard-header-inner">
+          <div class="flex items-center gap-4">
+            <button class="mobile-menu-btn" aria-label="Open menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 6h16M4 12h16M4 18h16"/>
+              </svg>
+            </button>
+            <nav class="breadcrumb">
+              <a href="../index.html">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+              </a>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+              <span class="breadcrumb-current">Wallet</span>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <div class="dashboard-content">
+        <div class="dashboard-welcome">
+          <h1>Wallet</h1>
+          <p>Manage your funds and payment methods.</p>
+        </div>
+
+        <!-- Balance Card -->
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+          <div class="card card-primary">
+            <div class="card-body">
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.875rem; margin-bottom: 0.5rem;">Available Balance</p>
+              <h2 style="font-size: 2.5rem; color: white; margin-bottom: 1rem;">$124,500.00</h2>
+              <div class="flex gap-3">
+                <button class="btn btn-outline-white btn-sm">Add Funds</button>
+                <button class="btn btn-outline-white btn-sm">Withdraw</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <p style="color: var(--slate-500); font-size: 0.875rem; margin-bottom: 0.5rem;">In Escrow</p>
+              <h2 style="font-size: 2rem; margin-bottom: 1rem;">$485,000.00</h2>
+              <p style="font-size: 0.875rem; color: var(--slate-500);">Across 3 active transactions</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <p style="color: var(--slate-500); font-size: 0.875rem; margin-bottom: 0.5rem;">Pending Release</p>
+              <h2 style="font-size: 2rem; margin-bottom: 1rem;">$75,000.00</h2>
+              <p style="font-size: 0.875rem; color: var(--slate-500);">Expected in 3-5 business days</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="card mb-6">
+          <div class="card-header">
+            <h3 class="card-title">Payment Methods</h3>
+            <button class="btn btn-primary btn-sm">Add Payment Method</button>
+          </div>
+          <div class="card-body" style="padding-top: 0;">
+            <div class="payment-methods-list">
+              <div class="payment-method-item">
+                <div class="flex items-center gap-4">
+                  <div class="payment-method-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="payment-method-name">Visa ending in 4242</p>
+                    <p class="payment-method-detail">Expires 12/2025</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="badge badge-primary">Default</span>
+                  <button class="btn btn-outline btn-sm">Edit</button>
+                </div>
+              </div>
+              <div class="payment-method-item">
+                <div class="flex items-center gap-4">
+                  <div class="payment-method-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 4H3a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/>
+                      <path d="M1 10h22"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="payment-method-name">Bank Account - Chase ****1234</p>
+                    <p class="payment-method-detail">Checking Account</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button class="btn btn-outline btn-sm">Set Default</button>
+                  <button class="btn btn-outline btn-sm">Edit</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Transactions -->
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Recent Activity</h3>
+            <a href="#" class="btn btn-outline btn-sm">View All</a>
+          </div>
+          <div class="card-body" style="padding: 0;">
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Type</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Escrow deposit - TXN-001</td>
+                    <td style="color: var(--red-500);">-$48,500.00</td>
+                    <td>Deposit</td>
+                    <td>Jan 15, 2024</td>
+                    <td><span class="txn-status completed">Completed</span></td>
+                  </tr>
+                  <tr>
+                    <td>Funds released - TXN-003</td>
+                    <td style="color: var(--green-500);">+$57,500.00</td>
+                    <td>Release</td>
+                    <td>Jan 10, 2024</td>
+                    <td><span class="txn-status completed">Completed</span></td>
+                  </tr>
+                  <tr>
+                    <td>Bank withdrawal</td>
+                    <td style="color: var(--red-500);">-$25,000.00</td>
+                    <td>Withdrawal</td>
+                    <td>Jan 8, 2024</td>
+                    <td><span class="txn-status completed">Completed</span></td>
+                  </tr>
+                  <tr>
+                    <td>Escrow deposit - TXN-004</td>
+                    <td style="color: var(--red-500);">-$42,500.00</td>
+                    <td>Deposit</td>
+                    <td>Jan 8, 2024</td>
+                    <td><span class="txn-status pending">Pending</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
